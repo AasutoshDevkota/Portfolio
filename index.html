@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aasutosh Devkota | Front-End Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <div class="page">
+ 
+    <!-- HEADER -->
+    <header class="header">
+      <h2 class="username">aasutosh devkota</h2>
+ 
+      <nav>
+        <ul class="nav_titles">
+          <li><a href="#home" class="active" data-target="home">Home</a></li>
+          <li><a href="#about" data-target="about">About</a></li>
+          <li><a href="#works" data-target="works">Works</a></li>
+          <li><a href="#skills" data-target="skills">Skills</a></li>
+        </ul>
+      </nav>
+ 
+      <div class="rectangle">
+        <a href="#contact" class="contact_link">Contact</a>
+        <div class="circle">
+          <img src="/images/up-arrow-svgrepo-com.svg" alt="Arrow" class="arrow_svg">
+        </div>
+      </div>
+    </header>
+ 
+    <!-- SCROLL-SNAP FRAME WRAPPER -->
+    <main class="main">
+ 
+      <!-- ============================================================
+           HOME / HERO
+           ============================================================ -->
+      <section class="frame hero-frame" id="home">
+        <div class="hero-content">
+ 
+          <!-- LEFT: TEXT -->
+          <div class="hero_left">
+            <div class="headline">
+              <span>Hi, I am Aasutosh Devkota.</span><br>
+              <span>I am <span class="highlight role-cycle"><span class="role-word">UI/UX Designer.</span><span class="role-word">Web Developer.</span><span class="role-word">Graphic Designer.</span></span></span>
+            </div>
+ 
+            <div class="sub_text">
+              <span>BSc CSIT student at Nepalaya College, TU with hands-on
+                experience in UI/UX design, Web Development and Graphic Design.
+                Ready to bring your ideas to life.
+              </span>
+            </div>
+ 
+            <div class="hero_button">
+              <div class="rect_hero">
+                <a href="#contact" class="hire_me">Let's Work Together</a>
+                <div class="circle_hero">
+                  <img src="/images/up-arrow-svgrepo-com.svg" alt="Arrow" class="arrow_svg">
+                </div>
+              </div>
+            </div>
+ 
+            <div class="clients">
+              <div class="avatars">
+                <div class="avatar"><img src="/images/balen.jpg" alt="Client"></div>
+                <div class="avatar"><img src="/images/Dol_Prasad_Aryal_RSP_(cropped).jpg" alt="Client"></div>
+                <div class="avatar"><img src="/images/Sudan_Gurung.jpg" alt="Client"></div>
+                <div class="avatar"><img src="/images/dilip-joshi-turns-into-jethalal-of-taarak-mehta-ka-ooltah-chashmah-irl-this-picture-is-the-proof001.webp" alt="Client"></div>
+              </div>
+              <span class="clients_text"><strong>1k+</strong> Clients</span>
+            </div>
+ 
+            <div class="hero_socials">
+              <a href="#" aria-label="GitHub" class="social_icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M9.5 15.5l-2-2 2-2M14.5 11.5l2 2-2 2"/></svg>
+              </a>
+              <a href="#" aria-label="LinkedIn" class="social_icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><line x1="7.5" y1="10" x2="7.5" y2="16.5"/><circle cx="7.5" cy="7" r="0.9" fill="currentColor" stroke="none"/><path d="M11.5 16.5V10M11.5 12.7c0-1.5 1-2.7 2.5-2.7s2.5 1.2 2.5 2.7v3.8"/></svg>
+              </a>
+              <a href="#" aria-label="Instagram" class="social_icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="6"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r="0.9" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+          </div>
+ 
+          <!-- RIGHT: IMAGE + ORBITING BADGES -->
+          <div class="hero_right">
+            <svg class="blob-svg" viewBox="0 0 640 480" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+              <path class="blob-shape blob-shape-a" d="M300 20 L300 455 C230 460 155 458 100 425 C50 395 32 350 42 302 C50 265 88 252 108 213 C128 175 106 145 126 103 C148 58 220 25 300 20 Z"/>
+              <path class="blob-shape blob-shape-b" d="M340 55 L340 460 C400 460 462 458 512 428 C562 398 582 358 560 318 C546 293 519 288 514 258 C509 222 546 208 556 172 C566 130 530 86 480 58 C440 34 380 38 340 55 Z"/>
+            </svg>
+ 
+            <div class="photo_ring">
+              <img src="/images/self.png" alt="Aasutosh Devkota" class="profile_photo">
+            </div>
+ 
+            <div class="orbit-wrap">
+              <div class="orbit orbit-1">
+                <div class="orbit-counter orbit-counter-1">
+                  <span class="badge badge-a">UI/UX Designer</span>
+                </div>
+              </div>
+              <div class="orbit orbit-2">
+                <div class="orbit-counter orbit-counter-2">
+                  <span class="badge badge-b">Web Developer</span>
+                </div>
+              </div>
+              <div class="orbit orbit-3">
+                <div class="orbit-counter orbit-counter-3">
+                  <span class="badge badge-c">Graphic Designer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+ 
+        </div>
+ 
+        <!-- DIAGONAL BANNER -->
+        <div class="banner">
+          <div class="banner-row banner-dark">
+            <span>Design &#10022; Develop &#10022; Discover &#10022; Design &#10022; Develop &#10022; Discover &#10022; Design &#10022; Develop &#10022; Discover &#10022; Design &#10022; Develop</span>
+          </div>
+          <div class="banner-row banner-gradient">
+          </div>
+        </div>
+      </section>
+ 
+      <!-- ============================================================
+           ABOUT
+           ============================================================ -->
+      <section class="frame" id="about">
+        <div class="section_head">
+          <span class="section_num">01</span>
+          <div>
+            <div class="section_tag">About Me</div>
+            <h2>The story <span class="accent">behind the screen</span></h2>
+          </div>
+        </div>
+ 
+        <div class="about_grid">
+          <div class="about_left">
+            <p>
+              I'm Aasutosh, a BSc CSIT student at Nepalaya College, Tribhuvan University,
+              with a habit of picking things apart to see how they work — then rebuilding
+              them better. My work sits at the crossroads of design and code: I sketch the
+              idea in Figma, then bring it to life with HTML, CSS, JavaScript and PHP.
+            </p>
+            <p>
+              Outside of coursework, I build real projects rather than just tutorials —
+              from price-comparison platforms to inventory systems — because that's where
+              I actually learn what "good design" needs to hold up to.
+            </p>
+            <div class="about_stats">
+              <div class="stat">
+                <span class="stat_num">2+</span>
+                <span class="stat_label">Years Learning</span>
+              </div>
+              <div class="stat">
+                <span class="stat_num">5+</span>
+                <span class="stat_label">Projects Built</span>
+              </div>
+              <div class="stat">
+                <span class="stat_num">3</span>
+                <span class="stat_label">Core Skillsets</span>
+              </div>
+            </div>
+          </div>
+ 
+          <div class="about_right">
+            <div class="qual_item">
+              <span class="qual_dot"></span>
+              <div class="qual_body">
+                <span class="qual_year">2019 — 2021</span>
+                <h4>+2, Science Faculty</h4>
+                <p>National School of Sciences, Lainchaur</p>
+              </div>
+            </div>
+            <div class="qual_item">
+              <span class="qual_dot"></span>
+              <div class="qual_body">
+                <span class="qual_year">2022 — Present</span>
+                <h4>BSc. CSIT</h4>
+                <p>Nepalaya College, Tribhuvan University</p>
+              </div>
+            </div>
+            <div class="qual_item">
+              <span class="qual_dot"></span>
+              <div class="qual_body">
+                <span class="qual_year">2023</span>
+                <h4>UI/UX Design Fundamentals</h4>
+                <p>Self-taught — Figma &amp; Adobe XD</p>
+              </div>
+            </div>
+            <div class="qual_item">
+              <span class="qual_dot"></span>
+              <div class="qual_body">
+                <span class="qual_year">2023 — Present</span>
+                <h4>Front-End Web Development</h4>
+                <p>HTML, CSS, JavaScript, PHP</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+ 
+      <!-- ============================================================
+           WORKS
+           ============================================================ -->
+      <section class="frame" id="works">
+        <div class="section_head">
+          <span class="section_num">02</span>
+          <div>
+            <div class="section_tag">Latest Works</div>
+            <h2>A couple of things <span class="accent">I've built</span></h2>
+          </div>
+        </div>
+ 
+        <div class="works_grid">
+ 
+          <div class="work_card">
+            <div class="work_thumb thumb-a">
+              <img src="/images/hamrodeal_banner.png" alt="HamroDeal banner" class="work_thumb_img">
+            </div>
+            <div class="work_info">
+              <h3>HamroDeal</h3>
+              <p>A price comparison platform that pulls listings from Daraz, Hukut, Jeevee and more so shoppers in Nepal can find the best deal in one search.</p>
+              <div class="work_tags">
+                <span class="tag">Web Dev</span>
+                <span class="tag tag-outline">UI/UX</span>
+              </div>
+              <a href="https://hamrodeal.pages.dev/" target="_blank" rel="noopener" class="view_site_btn">
+                View Site
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg>
+              </a>
+            </div>
+          </div>
+ 
+          <div class="work_card">
+            <div class="work_thumb thumb-b thumb-text">
+              <span class="thumb_text_label">IMS</span>
+            </div>
+            <div class="work_info">
+              <h3>Inventory Management System</h3>
+              <p>A CRUD-based system for tracking stock — add, update, and remove inventory records with a clean, straightforward dashboard.</p>
+              <div class="work_tags">
+                <span class="tag">PHP</span>
+                <span class="tag tag-outline">CRUD</span>
+              </div>
+            </div>
+          </div>
+ 
+        </div>
+      </section>
+ 
+      <!-- ============================================================
+           SKILLS
+           ============================================================ -->
+      <section class="frame" id="skills">
+        <div class="section_head">
+          <span class="section_num">03</span>
+          <div>
+            <div class="section_tag">Tools &amp; Skills</div>
+            <h2>What I <span class="accent">work with</span></h2>
+          </div>
+        </div>
+ 
+        <div class="skills_columns">
+ 
+          <div class="skill_col">
+            <h4 class="skill_col_title">UI/UX Design</h4>
+            <div class="skill_row">
+              <span class="skill_name">Figma</span>
+              <div class="skill_bar_track"><div class="skill_bar_fill" style="width:90%"></div></div>
+ 
+            </div>
+            <div class="skill_row">
+              <span class="skill_name">Adobe XD</span>
+              <div class="skill_bar_track"><div class="skill_bar_fill" style="width:75%"></div></div>
+ 
+            </div>
+          </div>
+ 
+          <div class="skill_col">
+            <h4 class="skill_col_title">Creative Design</h4>
+            <div class="skill_row">
+              <span class="skill_name">Photoshop</span>
+              <div class="skill_bar_track"><div class="skill_bar_fill" style="width:80%"></div></div>
+ 
+            </div>
+            <div class="skill_row">
+              <span class="skill_name">Illustrator</span>
+              <div class="skill_bar_track"><div class="skill_bar_fill" style="width:70%"></div></div>
+ 
+            </div>
+            <div class="skill_row">
+              <span class="skill_name">CapCut</span>
+              <div class="skill_bar_track"><div class="skill_bar_fill" style="width:65%"></div></div>
+ 
+            </div>
+          </div>
+ 
+          <div class="skill_col">
+            <h4 class="skill_col_title">Web Development</h4>
+            <div class="skill_row">
+              <span class="skill_name">HTML</span>
+              <div class="skill_bar_track"><div class="skill_bar_fill" style="width:90%"></div></div>
+ 
+            </div>
+            <div class="skill_row">
+              <span class="skill_name">CSS</span>
+              <div class="skill_bar_track"><div class="skill_bar_fill" style="width:85%"></div></div>
+ 
+            </div>
+            <div class="skill_row">
+              <span class="skill_name">JavaScript</span>
+              <div class="skill_bar_track"><div class="skill_bar_fill" style="width:75%"></div></div>
+ 
+            </div>
+            <div class="skill_row">
+              <span class="skill_name">PHP</span>
+              <div class="skill_bar_track"><div class="skill_bar_fill" style="width:70%"></div></div>
+ 
+            </div>
+          </div>
+ 
+        </div>
+      </section>
+ 
+      <!-- ============================================================
+           CONTACT + FOOTER
+           ============================================================ -->
+      <section class="frame contact-frame" id="contact">
+        <div class="section_head section_head-light">
+          <span class="section_num">04</span>
+          <div>
+            <div class="section_tag">Get In Touch</div>
+            <h2>Let's <span class="accent">work together</span></h2>
+          </div>
+        </div>
+ 
+        <div class="contact_grid">
+          <div class="contact_info">
+            <p>
+              I'm currently open to new opportunities and freelance work.
+              Whether you have a question or just want to say hi, I'll get
+              back to you as soon as I can.
+            </p>
+ 
+            <div class="contact_list">
+              <a href="mailto:aasutoshdevkota@gmail.com" class="contact_item">
+                <span class="contact_icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+                </span>
+                aasutoshdevkota@gmail.com
+              </a>
+              <a href="#" class="contact_item">
+                <span class="contact_icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M9.5 15.5l-2-2 2-2M14.5 11.5l2 2-2 2"/></svg>
+                </span>
+                github.com/aasutosh
+              </a>
+              <div class="contact_item">
+                <span class="contact_icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.4"/></svg>
+                </span>
+                Kathmandu, Nepal
+              </div>
+            </div>
+          </div>
+ 
+          <form class="contact_form" id="contactForm">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required>
+            </label>
+            <label>
+              Subject
+              <input type="text" name="subject" placeholder="What's this about?">
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" placeholder="Tell me a bit about your project..." required></textarea>
+            </label>
+            <button type="submit" class="rect_hero cta_button">
+              <span class="hire_me">Send Message</span>
+              <div class="circle_hero circle_hero-dark">
+                <img src="/images/up-arrow-svgrepo-com.svg" alt="Arrow" class="arrow_svg arrow_svg-white">
+              </div>
+            </button>
+          </form>
+        </div>
+ 
+        <footer class="footer">
+          <div class="footer_col footer_brand">
+            <span class="footer_name">aasutosh devkota</span>
+            <p class="footer_tag">Designing interfaces, building the code behind them.</p>
+            <div class="footer_socials">
+              <a href="#" aria-label="GitHub" class="social_icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M9.5 15.5l-2-2 2-2M14.5 11.5l2 2-2 2"/></svg>
+              </a>
+              <a href="#" aria-label="LinkedIn" class="social_icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><line x1="7.5" y1="10" x2="7.5" y2="16.5"/><circle cx="7.5" cy="7" r="0.9" fill="currentColor" stroke="none"/><path d="M11.5 16.5V10M11.5 12.7c0-1.5 1-2.7 2.5-2.7s2.5 1.2 2.5 2.7v3.8"/></svg>
+              </a>
+              <a href="#" aria-label="Instagram" class="social_icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="6"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r="0.9" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+          </div>
+ 
+          <div class="footer_col">
+            <h5>Quick Links</h5>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#works">Works</a>
+            <a href="#skills">Skills</a>
+          </div>
+ 
+          <div class="footer_col">
+            <h5>Get in Touch</h5>
+            <a href="">+977 9767300463</a>
+            <a href="mailto:aasutoshdevkota@gmail.com">aasutoshdevkota@gmail.com</a>
+            <a href="#">Kathmandu, Nepal</a>
+          </div>
+        </footer>
+    
+ 
+        <div class="footer_bottom">&copy; 2026 Aasutosh Devkota. All Rights Reserved.</div>
+      </section>
+ 
+    </main>
+ 
+  </div>
+ 
+</body>
+</html>
